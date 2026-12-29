@@ -1,0 +1,181 @@
+UK Drill CC0 Kit - original CC0 recordings
+
+PF_UKDrillKit_Kick_01_Tight.wav
+  https://freesound.org/people/Walter_Odington/sounds/25621/ by Walter_Odington (CC0-1.0)
+
+PF_UKDrillKit_Kick_02_Deep.wav
+  https://freesound.org/people/Jaymz_mot/sounds/64394/ by Jaymz_mot (CC0-1.0)
+
+PF_UKDrillKit_Kick_03_Deep.wav
+  https://freesound.org/people/ErrorCell/sounds/36518/ by ErrorCell (CC0-1.0)
+
+PF_UKDrillKit_Kick_04_Punchy.wav
+  https://freesound.org/people/ErrorCell/sounds/36499/ by ErrorCell (CC0-1.0)
+
+PF_UKDrillKit_Kick_05_Deep.wav
+  https://freesound.org/people/Mr_LaRo/sounds/238808/ by Mr_LaRo (CC0-1.0)
+
+PF_UKDrillKit_Kick_06_Deep.wav
+  https://freesound.org/people/ErrorCell/sounds/36504/ by ErrorCell (CC0-1.0)
+
+PF_UKDrillKit_Kick_07_Deep.wav
+  https://freesound.org/people/ErrorCell/sounds/36521/ by ErrorCell (CC0-1.0)
+
+PF_UKDrillKit_Kick_08_Punchy.wav
+  https://freesound.org/people/ErrorCell/sounds/36507/ by ErrorCell (CC0-1.0)
+
+PF_UKDrillKit_Kick_09_Deep.wav
+  https://freesound.org/people/soneproject/sounds/332352/ by soneproject (CC0-1.0)
+
+PF_UKDrillKit_Kick_10_Hard.wav
+  https://freesound.org/people/Walter_Odington/sounds/25611/ by Walter_Odington (CC0-1.0)
+
+PF_UKDrillKit_Kick_11_Hard.wav
+  https://freesound.org/people/Hard3eat/sounds/266778/ by Hard3eat (CC0-1.0)
+
+PF_UKDrillKit_Kick_12_Hard.wav
+  https://freesound.org/people/Walter_Odington/sounds/25610/ by Walter_Odington (CC0-1.0)
+
+PF_UKDrillKit_Snare_01_Tight.wav
+  https://freesound.org/people/Teyloh/sounds/731558/ by Teyloh (CC0-1.0)
+
+PF_UKDrillKit_Snare_02_Bright.wav
+  https://freesound.org/people/NovaSoundTechnology/sounds/347131/ by NovaSoundTechnology (CC0-1.0)
+
+PF_UKDrillKit_Snare_03_Tight.wav
+  https://freesound.org/people/mikobuntu/sounds/475702/ by mikobuntu (CC0-1.0)
+
+PF_UKDrillKit_Snare_04_Crisp.wav
+  https://freesound.org/people/deadrobotmusic/sounds/577241/ by deadrobotmusic (CC0-1.0)
+
+PF_UKDrillKit_Snare_05_Tight.wav
+  https://freesound.org/people/Rippleys_Circus/sounds/542869/ by Rippleys_Circus (CC0-1.0)
+
+PF_UKDrillKit_Snare_06_Tight.wav
+  https://freesound.org/people/Rippleys_Circus/sounds/542866/ by Rippleys_Circus (CC0-1.0)
+
+PF_UKDrillKit_Snare_07_Bright.wav
+  https://freesound.org/people/harrisonlace/sounds/751252/ by harrisonlace (CC0-1.0)
+
+PF_UKDrillKit_Snare_08_Tight.wav
+  https://freesound.org/people/deadrobotmusic/sounds/577205/ by deadrobotmusic (CC0-1.0)
+
+PF_UKDrillKit_Clap_01_Tight.wav
+  https://freesound.org/people/zinzan_101/sounds/91787/ by zinzan_101 (CC0-1.0)
+
+PF_UKDrillKit_Clap_02_Crisp.wav
+  https://freesound.org/people/gnuoctathorpe/sounds/404875/ by gnuoctathorpe (CC0-1.0)
+
+PF_UKDrillKit_Clap_03_Crisp.wav
+  https://freesound.org/people/Sami_Kullstr%C3%B6m/sounds/388042/ by Sami_Kullström (CC0-1.0)
+
+PF_UKDrillKit_Clap_04_Tight.wav
+  https://freesound.org/people/Stumber/sounds/199266/ by Stumber (CC0-1.0)
+
+PF_UKDrillKit_Clap_05_Crisp.wav
+  https://freesound.org/people/Alex_The_Amature/sounds/275140/ by Alex_The_Amature (CC0-1.0)
+
+PF_UKDrillKit_Clap_06_Crisp.wav
+  https://freesound.org/people/ed5/sounds/388879/ by ed5 (CC0-1.0)
+
+PF_UKDrillKit_Hat_01_Tight.wav
+  https://freesound.org/people/Rippleys_Circus/sounds/542796/ by Rippleys_Circus (CC0-1.0)
+
+PF_UKDrillKit_Hat_02_Bright.wav
+  https://freesound.org/people/Rippleys_Circus/sounds/542904/ by Rippleys_Circus (CC0-1.0)
+
+PF_UKDrillKit_Hat_03_Bright.wav
+  https://freesound.org/people/Rippleys_Circus/sounds/542903/ by Rippleys_Circus (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_01_Warm.wav
+  https://freesound.org/people/LogicMoon/sounds/174005/ by LogicMoon (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_02_Bright_128bpm.wav
+  https://freesound.org/people/juststitches/sounds/787878/ by juststitches (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_03_Warm_131bpm.wav
+  https://freesound.org/people/numerocuatro/sounds/741959/ by numerocuatro (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_04_Bright.wav
+  https://freesound.org/people/kendallbear/sounds/528431/ by kendallbear (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_05_Bright_137bpm.wav
+  https://freesound.org/people/deadrobotmusic/sounds/737291/ by deadrobotmusic (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_06_Bright_68bpm.wav
+  https://freesound.org/people/synxwtf/sounds/615783/ by synxwtf (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_07_Bright_88bpm.wav
+  https://freesound.org/people/Sebeat/sounds/353607/ by Sebeat (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_08_Bright_135bpm.wav
+  https://freesound.org/people/synxwtf/sounds/615779/ by synxwtf (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_09_Bright.wav
+  https://freesound.org/people/BaDoink/sounds/540687/ by BaDoink (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_10_Bright_125bpm.wav
+  https://freesound.org/people/synxwtf/sounds/615784/ by synxwtf (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_11_Dark_92bpm.wav
+  https://freesound.org/people/steevee300/sounds/625718/ by steevee300 (CC0-1.0)
+
+PF_UKDrillKit_DrumLoop_12_Bright_145bpm.wav
+  https://freesound.org/people/synxwtf/sounds/615782/ by synxwtf (CC0-1.0)
+
+PF_UKDrillKit_Snap_01_Bright.wav
+  https://github.com/sfzinstruments/body_percussion by body_percussion (CC0-1.0)
+
+PF_UKDrillKit_Snap_02_Bright.wav
+  https://github.com/sfzinstruments/body_percussion by body_percussion (CC0-1.0)
+
+PF_UKDrillKit_Snap_03_Crisp.wav
+  https://github.com/sfzinstruments/body_percussion by body_percussion (CC0-1.0)
+
+PF_UKDrillKit_Snap_04_Crisp.wav
+  https://github.com/sfzinstruments/body_percussion by body_percussion (CC0-1.0)
+
+PF_UKDrillKit_Bass_01_Deep.wav
+  https://freesound.org/people/reathance/sounds/503467/ by reathance (CC0-1.0)
+
+PF_UKDrillKit_Bass_02_Deep.wav
+  https://freesound.org/people/nobody0101/sounds/717617/ by nobody0101 (CC0-1.0)
+
+PF_UKDrillKit_Bass_03_Deep_C#3.wav
+  https://freesound.org/people/Uberproduktion/sounds/455645/ by Uberproduktion (CC0-1.0)
+
+PF_UKDrillKit_Bass_04_Punchy.wav
+  https://freesound.org/people/8bitmyketison/sounds/701103/ by 8bitmyketison (CC0-1.0)
+
+PF_UKDrillKit_Bass_05_Punchy.wav
+  https://freesound.org/people/tulsi_sounds/sounds/399130/ by tulsi_sounds (CC0-1.0)
+
+PF_UKDrillKit_Bass_06_Deep_C3.wav
+  https://freesound.org/people/grvmusic/sounds/717961/ by grvmusic (CC0-1.0)
+
+PF_UKDrillKit_Bass_07_Deep.wav
+  https://freesound.org/people/Rippleys_Circus/sounds/542822/ by Rippleys_Circus (CC0-1.0)
+
+PF_UKDrillKit_Bass_08_Hard.wav
+  https://freesound.org/people/Uberproduktion/sounds/455634/ by Uberproduktion (CC0-1.0)
+
+PF_UKDrillKit_Bass_09_Hard.wav
+  https://freesound.org/people/stomachache/sounds/158658/ by stomachache (CC0-1.0)
+
+PF_UKDrillKit_Bass_10_Hard.wav
+  https://freesound.org/people/Uberproduktion/sounds/455640/ by Uberproduktion (CC0-1.0)
+
+PF_UKDrillKit_Bass_11_Hard.wav
+  https://freesound.org/people/stomachache/sounds/158680/ by stomachache (CC0-1.0)
+
+PF_UKDrillKit_Bass_12_Deep.wav
+  https://freesound.org/people/1102bpm/sounds/732223/ by 1102bpm (CC0-1.0)
+
+PF_UKDrillKit_Bass_13_Hard.wav
+  https://freesound.org/people/Uberproduktion/sounds/455641/ by Uberproduktion (CC0-1.0)
+
+PF_UKDrillKit_Bass_14_Deep.wav
+  https://freesound.org/people/Rippleys_Circus/sounds/542818/ by Rippleys_Circus (CC0-1.0)
+
+PF_UKDrillKit_Bass_15_Punchy_A#3.wav
+  https://freesound.org/people/Uberproduktion/sounds/455630/ by Uberproduktion (CC0-1.0)

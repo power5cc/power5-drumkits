@@ -1,0 +1,193 @@
+Melodic House CC0 Kit - original CC0 recordings
+
+PF_MelodicHouseDeepHouse_Kick_01_Tight.wav
+  https://freesound.org/people/ErrorCell/sounds/36535/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Kick_02_Punchy.wav
+  https://freesound.org/people/ErrorCell/sounds/36534/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Kick_03_Deep.wav
+  https://freesound.org/people/ErrorCell/sounds/36527/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Kick_04_Deep.wav
+  https://freesound.org/people/ErrorCell/sounds/36522/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Kick_05_Punchy.wav
+  https://freesound.org/people/Hard3eat/sounds/259260/ by Hard3eat (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Kick_06_Deep.wav
+  https://freesound.org/people/soneproject/sounds/244352/ by soneproject (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_01_Crisp.wav
+  https://freesound.org/people/NovaSoundTechnology/sounds/198031/ by NovaSoundTechnology (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_02_Tight.wav
+  https://freesound.org/people/duskstep/sounds/160861/ by duskstep (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_03_Tight.wav
+  https://freesound.org/people/ErrorCell/sounds/36765/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_04_Bright.wav
+  https://freesound.org/people/ErrorCell/sounds/36764/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_05_Tight.wav
+  https://freesound.org/people/ErrorCell/sounds/36767/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_06_Bright.wav
+  https://freesound.org/people/ErrorCell/sounds/36772/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_07_Tight.wav
+  https://freesound.org/people/ErrorCell/sounds/36769/ by ErrorCell (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Snare_08_Crisp.wav
+  https://freesound.org/people/Prohonor/sounds/654385/ by Prohonor (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Clap_01_Crisp.wav
+  https://freesound.org/people/darcyadam/sounds/634251/ by darcyadam (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_01_Bright.wav
+  https://freesound.org/people/Bruna32U/sounds/111072/ by Bruna32U (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_02_Warm_126bpm.wav
+  https://freesound.org/people/Bliss/sounds/165783/ by Bliss (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_03_Warm_126bpm.wav
+  https://freesound.org/people/Bliss/sounds/165772/ by Bliss (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_04_Bright_130bpm.wav
+  https://freesound.org/people/Br4dzdestroyer/sounds/369044/ by Br4dzdestroyer (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_05_Bright.wav
+  https://freesound.org/people/waveplaySFX/sounds/235409/ by waveplaySFX (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_06_Bright_122bpm.wav
+  https://freesound.org/people/waveplaySFX/sounds/235836/ by waveplaySFX (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_07_Bright_130bpm.wav
+  https://freesound.org/people/OttoRecV8/sounds/170821/ by OttoRecV8 (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_08_Bright_127bpm.wav
+  https://freesound.org/people/OttoRecV8/sounds/169939/ by OttoRecV8 (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_09_Bright_127bpm.wav
+  https://freesound.org/people/Akosombo/sounds/237435/ by Akosombo (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_10_Bright_131bpm.wav
+  https://freesound.org/people/Vrezerino/sounds/51668/ by Vrezerino (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_11_Warm.wav
+  https://freesound.org/people/AlonnaAllen/sounds/336154/ by AlonnaAllen (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_DrumLoop_12_Bright.wav
+  https://freesound.org/people/Teacoma/sounds/351147/ by Teacoma (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveClap_01_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.frankensnare by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveClap_02_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.frankensnare by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveClap_03_Crisp.wav
+  https://github.com/sfzinstruments/karoryfer.frankensnare by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveHat_01_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.unruly-drums by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveHat_02_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.unruly-drums by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveHat_03_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.unruly-drums by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveHat_04_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.unruly-drums by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveHat_05_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.unruly-drums by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_LiveHat_06_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.unruly-drums by Karoryfer Samples (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_PercLive_01_Crisp.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_PercLive_02_Crisp.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_PercLive_03_Bright.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_PercLive_04_Crisp.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_PercLive_05_Crisp.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_PercLive_06_Crisp.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_01_Crisp.wav
+  https://freesound.org/people/deadrobotmusic/sounds/703691/ by deadrobotmusic (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_02_Dark.wav
+  https://freesound.org/people/voxlab/sounds/592266/ by voxlab (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_03_Dark.wav
+  https://freesound.org/people/voxlab/sounds/592268/ by voxlab (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_04_Crisp.wav
+  https://freesound.org/people/DZeDeNZ/sounds/564868/ by DZeDeNZ (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_05_Crisp.wav
+  https://freesound.org/people/deadrobotmusic/sounds/703690/ by deadrobotmusic (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_06_Dark_C3.wav
+  https://freesound.org/people/gmortizwavs/sounds/655203/ by gmortizwavs (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_07_Dark.wav
+  https://freesound.org/people/janbuilderr/sounds/789813/ by janbuilderr (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_08_Bright.wav
+  https://freesound.org/people/@realdavidfloat/sounds/424043/ by @realdavidfloat (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_09_Bright.wav
+  https://freesound.org/people/@realdavidfloat/sounds/424070/ by @realdavidfloat (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_10_Bright.wav
+  https://freesound.org/people/@realdavidfloat/sounds/424052/ by @realdavidfloat (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_11_Bright.wav
+  https://freesound.org/people/@realdavidfloat/sounds/424048/ by @realdavidfloat (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_Synth_12_Crisp_C4.wav
+  https://freesound.org/people/deleted_user_6725533/sounds/528363/ by deleted_user_6725533 (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_01_Warm.wav
+  https://freesound.org/people/kasa90/sounds/144027/ by kasa90 (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_02_Bright.wav
+  https://freesound.org/people/Orboscope/sounds/377144/ by Orboscope (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_03_Warm.wav
+  https://freesound.org/people/Keygenerator/sounds/104310/ by Keygenerator (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_04_Dark_C.wav
+  https://freesound.org/people/deadrobotmusic/sounds/555708/ by deadrobotmusic (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_05_Dark_118bpm_C.wav
+  https://freesound.org/people/kasa90/sounds/143206/ by kasa90 (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_06_Dark.wav
+  https://freesound.org/people/Johnnie_Holiday/sounds/688234/ by Johnnie_Holiday (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_07_Warm_G#.wav
+  https://freesound.org/people/deadrobotmusic/sounds/635040/ by deadrobotmusic (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_08_Warm_Gm.wav
+  https://freesound.org/people/waveplaySFX/sounds/188711/ by waveplaySFX (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_09_Warm_A.wav
+  https://freesound.org/people/kasa90/sounds/144133/ by kasa90 (CC0-1.0)
+
+PF_MelodicHouseDeepHouse_MusicLoop_10_Dark_93bpm_C.wav
+  https://freesound.org/people/deadrobotmusic/sounds/555706/ by deadrobotmusic (CC0-1.0)

@@ -1,0 +1,187 @@
+Drum & Bass CC0 Kit - original CC0 recordings
+
+PF_DrumBassNeuroDnBArsenal_Kick_01_Tight.wav
+  https://freesound.org/people/kopreusz/sounds/512175/ by kopreusz (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Kick_02_Deep.wav
+  https://freesound.org/people/goober_r_r/sounds/843978/ by goober_r_r (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Kick_03_Tight.wav
+  https://freesound.org/people/inlinebeats/sounds/458034/ by inlinebeats (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Kick_04_Hard.wav
+  https://freesound.org/people/eryps/sounds/547158/ by eryps (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Kick_05_Hard.wav
+  https://freesound.org/people/eryps/sounds/547153/ by eryps (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_01_Bright.wav
+  https://freesound.org/people/n1ghthawk/sounds/172122/ by n1ghthawk (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_02_Bright.wav
+  https://freesound.org/people/pleasurethepriestess/sounds/158641/ by pleasurethepriestess (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_03_Bright.wav
+  https://freesound.org/people/PanxoZerok/sounds/578526/ by PanxoZerok (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_04_Bright.wav
+  https://freesound.org/people/eryps/sounds/355067/ by eryps (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_05_Tight.wav
+  https://freesound.org/people/eryps/sounds/355068/ by eryps (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_06_Tight.wav
+  https://freesound.org/people/duskstep/sounds/160863/ by duskstep (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_07_Tight.wav
+  https://freesound.org/people/spinozz/sounds/271042/ by spinozz (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Snare_08_Tight.wav
+  https://freesound.org/people/duskstep/sounds/160857/ by duskstep (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Hat_01_Bright.wav
+  https://freesound.org/people/lennartgreen/sounds/566899/ by lennartgreen (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Hat_02_Bright.wav
+  https://freesound.org/people/lennartgreen/sounds/566893/ by lennartgreen (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Hat_03_Tight.wav
+  https://freesound.org/people/lennartgreen/sounds/566898/ by lennartgreen (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Perc_01_Crisp.wav
+  https://freesound.org/people/modusmogulus/sounds/840692/ by modusmogulus (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_01_Warm.wav
+  https://freesound.org/people/RutgerMuller/sounds/51257/ by RutgerMuller (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_02_Bright_164bpm.wav
+  https://freesound.org/people/RutgerMuller/sounds/50708/ by RutgerMuller (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_03_Bright_87bpm.wav
+  https://freesound.org/people/dahovv/sounds/65768/ by dahovv (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_04_Bright_114bpm.wav
+  https://freesound.org/people/Chameon/sounds/396164/ by Chameon (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_05_Bright_120bpm.wav
+  https://freesound.org/people/Bronxio/sounds/200173/ by Bronxio (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_06_Warm_177bpm.wav
+  https://freesound.org/people/goldendiaphragm/sounds/242720/ by goldendiaphragm (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_07_Bright_80bpm.wav
+  https://freesound.org/people/RutgerMuller/sounds/50712/ by RutgerMuller (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_08_Bright_157bpm.wav
+  https://freesound.org/people/unfa/sounds/185615/ by unfa (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_09_Bright_96bpm.wav
+  https://freesound.org/people/Bronxio/sounds/111159/ by Bronxio (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_10_Bright_163bpm.wav
+  https://freesound.org/people/RutgerMuller/sounds/50709/ by RutgerMuller (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_11_Bright_87bpm.wav
+  https://freesound.org/people/harrisonlace/sounds/669926/ by harrisonlace (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_DrumLoop_12_Bright.wav
+  https://freesound.org/people/Alastair_Pursloe/sounds/156863/ by Alastair_Pursloe (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_ClapBody_01_Crisp.wav
+  https://github.com/sfzinstruments/body_percussion by body_percussion (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_ClapBody_02_Crisp.wav
+  https://github.com/sfzinstruments/body_percussion by body_percussion (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_LiveHat_01_Crisp.wav
+  https://github.com/sfzinstruments/karoryfer.big-rusty-drums by Karoryfer Samples (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_LiveHat_02_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.big-rusty-drums by Karoryfer Samples (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_LiveHat_03_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.big-rusty-drums by Karoryfer Samples (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_LiveHat_04_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.big-rusty-drums by Karoryfer Samples (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_LiveHat_05_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.big-rusty-drums by Karoryfer Samples (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_LiveHat_06_Bright.wav
+  https://github.com/sfzinstruments/karoryfer.big-rusty-drums by Karoryfer Samples (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_PercLive_01_Bright.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_PercLive_02_Bright.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_PercLive_03_Bright.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_PercLive_04_Bright.wav
+  https://github.com/sfzinstruments/virtuosity_drums by virtuosity_drums (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_01_Deep.wav
+  https://freesound.org/people/the_semen_incident/sounds/39303/ by the_semen_incident (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_02_Punchy.wav
+  https://freesound.org/people/kival/sounds/202765/ by kival (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_03_Deep.wav
+  https://freesound.org/people/bartsimp1/sounds/734852/ by bartsimp1 (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_04_Hard.wav
+  https://freesound.org/people/El_Bardo/sounds/521145/ by El_Bardo (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_05_Deep_A1.wav
+  https://freesound.org/people/hardwareshaba/sounds/326574/ by hardwareshaba (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_06_Hard.wav
+  https://freesound.org/people/hardwareshaba/sounds/326613/ by hardwareshaba (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_07_Hard.wav
+  https://freesound.org/people/catawake/sounds/497234/ by catawake (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_08_Deep.wav
+  https://freesound.org/people/mikobuntu/sounds/424023/ by mikobuntu (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_09_Deep.wav
+  https://freesound.org/people/spinozz/sounds/557585/ by spinozz (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_10_Punchy.wav
+  https://freesound.org/people/spinozz/sounds/557537/ by spinozz (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_11_Deep.wav
+  https://freesound.org/people/mikobuntu/sounds/424024/ by mikobuntu (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_12_Punchy.wav
+  https://freesound.org/people/CAT-FOX_ALEX/sounds/865892/ by CAT-FOX_ALEX (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_13_Hard.wav
+  https://freesound.org/people/RoFFLiXX/sounds/692058/ by RoFFLiXX (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_14_Hard.wav
+  https://freesound.org/people/hardwareshaba/sounds/326596/ by hardwareshaba (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_Bass_15_Deep.wav
+  https://freesound.org/people/hardwareshaba/sounds/326586/ by hardwareshaba (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_FX_01_Bright.wav
+  https://freesound.org/people/fletrik/sounds/132854/ by fletrik (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_FX_02_Bright.wav
+  https://freesound.org/people/GhostSyndicate/sounds/396794/ by GhostSyndicate (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_FX_03_Crisp.wav
+  https://freesound.org/people/matze73/sounds/265933/ by matze73 (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_FX_04_Crisp.wav
+  https://freesound.org/people/harrisonlace/sounds/771962/ by harrisonlace (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_FX_05_Bright.wav
+  https://freesound.org/people/matze73/sounds/265959/ by matze73 (CC0-1.0)
+
+PF_DrumBassNeuroDnBArsenal_FX_06_Bright.wav
+  https://freesound.org/people/matze73/sounds/265927/ by matze73 (CC0-1.0)
